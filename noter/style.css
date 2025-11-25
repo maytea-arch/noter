@@ -1,0 +1,199 @@
+
+body {
+  background-color: #F9FEFF;
+  color: #2E2E2E;
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: linear-gradient(135deg, #6EE7E8, #B2FFF8);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  color: #2E2E2E;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+#modeSwitch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #9BF6FF, #6EE7E8);
+  transition: background 0.3s, transform 0.2s;
+}
+
+#modeSwitch:hover {
+  transform: translateY(-2px);
+}
+
+main {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+#noteForm {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#noteForm input,
+#noteForm textarea {
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  border: 1px solid #6EE7E8;
+  font-family: inherit;
+  font-size: 16px;
+  resize: none;
+  transition: 0.3s ease;
+  background-color: #E0FFFF;
+}
+
+#noteForm input:focus,
+#noteForm textarea:focus {
+  outline: none;
+  border: 2px solid #6EE7E8;
+  box-shadow: 0 4px 12px rgba(110, 231, 232, 0.5);
+}
+
+#noteForm button {
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #9BF6FF, #6EE7E8);
+  color: #2E2E2E;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease, transform 0.2s;
+}
+
+#noteForm button:hover {
+  background: linear-gradient(135deg, #6EE7E8, #9BF6FF);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.notes-section {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.note {
+  background: linear-gradient(135deg, #B2FFF8, #9BF6FF);
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.note:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.18);
+  background: linear-gradient(135deg, #9BF6FF, #6EE7E8);
+}
+
+.note h2 {
+  margin: 0 0 12px 0;
+}
+
+.note p {
+  margin: 0;
+}
+
+.note button {
+  margin-top: 14px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #9BF6FF, #6EE7E8);
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease, transform 0.2s;
+  margin-right: 10px;
+}
+
+.note button:hover {
+  background: linear-gradient(135deg, #6EE7E8, #9BF6FF);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #F9FEFF;
+}
+
+body.dark-mode header {
+  background: linear-gradient(135deg, #0A9396, #005F5F);
+}
+
+body.dark-mode #modeSwitch {
+  background: linear-gradient(135deg, #6EE7E8, #0A9396);
+}
+
+body.dark-mode #noteForm input,
+body.dark-mode #noteForm textarea {
+  background-color: #1E1E1E;
+  color: #F9FEFF;
+  border: 1px solid #6EE7E8;
+}
+
+body.dark-mode #noteForm input:focus,
+body.dark-mode #noteForm textarea:focus {
+  background-color: #0A9396;
+  border: 2px solid #6EE7E8;
+  box-shadow: 0 4px 12px rgba(110, 231, 232, 0.5);
+}
+
+body.dark-mode #noteForm button {
+  background: linear-gradient(135deg, #6EE7E8, #0A9396);
+  color: #121212;
+}
+
+body.dark-mode #noteForm button:hover {
+  background: linear-gradient(135deg, #0A9396, #6EE7E8);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+body.dark-mode .note {
+  background: linear-gradient(135deg, #0A9396, #005F5F);
+}
+
+body.dark-mode .note:hover {
+  background: linear-gradient(135deg, #005F5F, #6EE7E8);
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  #noteForm, .notes-section {
+    width: 100%;
+  }
+}
